@@ -1,0 +1,79 @@
+{
+  "rows": 24,
+  "statuses": {
+    "OK": 6,
+    "Corrected": 16,
+    "Question": 2
+  },
+  "before": [
+    {
+      "id": "S03",
+      "issues": [
+        "placeholders"
+      ]
+    },
+    {
+      "id": "S11",
+      "issues": [
+        "placeholders"
+      ]
+    },
+    {
+      "id": "S12",
+      "issues": [
+        "placeholders"
+      ]
+    },
+    {
+      "id": "S13",
+      "issues": [
+        "placeholders"
+      ]
+    },
+    {
+      "id": "S14",
+      "issues": [
+        "brand"
+      ]
+    },
+    {
+      "id": "S15",
+      "issues": [
+        "tags"
+      ]
+    },
+    {
+      "id": "S16",
+      "issues": [
+        "breaks"
+      ]
+    },
+    {
+      "id": "S23",
+      "issues": [
+        "placeholders"
+      ]
+    }
+  ],
+  "after": [],
+  "errors": [],
+  "negativeControls": [
+    {
+      "rule": "placeholders",
+      "passed": true
+    },
+    {
+      "rule": "tags",
+      "passed": true
+    },
+    {
+      "rule": "breaks",
+      "passed": true
+    },
+    {
+      "rule": "brand",
+      "passed": true
+    }
+  ],
+  "scope": "Structural checks only; Arabic linguistic, device-layout and contextual approval pending."
+}

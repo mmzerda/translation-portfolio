@@ -1,0 +1,218 @@
+[
+  {
+    "id": "S01",
+    "context": "Button",
+    "source": "Top up",
+    "initial": "اشحن الرصيد",
+    "final": "اشحن الرصيد",
+    "status": "OK",
+    "comment": "Clear action."
+  },
+  {
+    "id": "S02",
+    "context": "Account label",
+    "source": "Balance",
+    "initial": "ميزان",
+    "final": "الرصيد",
+    "status": "Corrected",
+    "comment": "Use account terminology."
+  },
+  {
+    "id": "S03",
+    "context": "Balance message",
+    "source": "Your balance is %1$s",
+    "initial": "رصيدك هو",
+    "final": "رصيدك: %1$s",
+    "status": "Corrected",
+    "comment": "Restore the positional placeholder."
+  },
+  {
+    "id": "S04",
+    "context": "Input label",
+    "source": "Promo code",
+    "initial": "كود العرض",
+    "final": "الرمز الترويجي",
+    "status": "Corrected",
+    "comment": "Standardize terminology."
+  },
+  {
+    "id": "S05",
+    "context": "Input label",
+    "source": "Invite code",
+    "initial": "رمز الدعوة",
+    "final": "رمز الدعوة",
+    "status": "OK",
+    "comment": "Consistent with invitation terminology."
+  },
+  {
+    "id": "S06",
+    "context": "Button",
+    "source": "Apply",
+    "initial": "يطبق",
+    "final": "تطبيق",
+    "status": "Corrected",
+    "comment": "Use a concise button label."
+  },
+  {
+    "id": "S07",
+    "context": "Validation",
+    "source": "Invalid promo code",
+    "initial": "الكود غير صحيح",
+    "final": "الرمز الترويجي غير صالح",
+    "status": "Corrected",
+    "comment": "Identify the invalid field."
+  },
+  {
+    "id": "S08",
+    "context": "Confirmation",
+    "source": "Top-up successful",
+    "initial": "نجح التوب أب",
+    "final": "تم شحن الرصيد",
+    "status": "Corrected",
+    "comment": "Natural Modern Standard Arabic."
+  },
+  {
+    "id": "S09",
+    "context": "Error",
+    "source": "Payment failed. Try again.",
+    "initial": "فشل الدفع. حاول مجدداً.",
+    "final": "تعذّر الدفع. حاول مرة أخرى.",
+    "status": "Corrected",
+    "comment": "Improve natural error wording."
+  },
+  {
+    "id": "S10",
+    "context": "Button",
+    "source": "Call now",
+    "initial": "اتصل الآن",
+    "final": "اتصل الآن",
+    "status": "OK",
+    "comment": "Clear action."
+  },
+  {
+    "id": "S11",
+    "context": "Rate label",
+    "source": "%1$s per minute",
+    "initial": "%s للدقيقة",
+    "final": "%1$s للدقيقة",
+    "status": "Corrected",
+    "comment": "Preserve positional placeholder exactly."
+  },
+  {
+    "id": "S12",
+    "context": "Notice",
+    "source": "Calls to %s are unavailable.",
+    "initial": "الاتصالات غير متاحة.",
+    "final": "الاتصال بـ%s غير متاح.",
+    "status": "Corrected",
+    "comment": "Restore destination placeholder."
+  },
+  {
+    "id": "S13",
+    "context": "Duration",
+    "source": "Call duration: %d min",
+    "initial": "مدة المكالمة: %s دقيقة",
+    "final": "مدة المكالمة: %d د",
+    "status": "Corrected",
+    "comment": "Restore integer placeholder; compact unit label."
+  },
+  {
+    "id": "S14",
+    "context": "Brand notice",
+    "source": "Welcome to DemoCall",
+    "initial": "مرحبًا بك في ديموكول",
+    "final": "مرحبًا بك في DemoCall",
+    "status": "Corrected",
+    "comment": "Preserve fictional brand spelling."
+  },
+  {
+    "id": "S15",
+    "context": "Rich text",
+    "source": "<b>Low balance</b>",
+    "initial": "الرصيد منخفض",
+    "final": "<b>الرصيد منخفض</b>",
+    "status": "Corrected",
+    "comment": "Restore formatting tags."
+  },
+  {
+    "id": "S16",
+    "context": "Multiline notice",
+    "source": "Payment received.\\nThank you!",
+    "initial": "تم استلام الدفع. شكرًا!",
+    "final": "تم استلام الدفعة.\\nشكرًا لك!",
+    "status": "Corrected",
+    "comment": "Preserve literal escaped line break."
+  },
+  {
+    "id": "S17",
+    "context": "Settings title",
+    "source": "Notifications",
+    "initial": "الإشعارات",
+    "final": "الإشعارات",
+    "status": "OK",
+    "comment": "Standard label."
+  },
+  {
+    "id": "S18",
+    "context": "Button",
+    "source": "Continue",
+    "initial": "Continue",
+    "final": "متابعة",
+    "status": "Corrected",
+    "comment": "Translate untranslated text."
+  },
+  {
+    "id": "S19",
+    "context": "Button",
+    "source": "Cancel",
+    "initial": "إلغاء",
+    "final": "إلغاء",
+    "status": "OK",
+    "comment": "Standard label."
+  },
+  {
+    "id": "S20",
+    "context": "Account action",
+    "source": "Sign out",
+    "initial": "توقيع الخروج",
+    "final": "تسجيل الخروج",
+    "status": "Corrected",
+    "comment": "Use established UI terminology."
+  },
+  {
+    "id": "S21",
+    "context": "Ambiguous label",
+    "source": "Credit",
+    "initial": "ائتمان",
+    "final": "رصيد",
+    "status": "Question",
+    "comment": "Confirm whether this means prepaid balance or credit facility."
+  },
+  {
+    "id": "S22",
+    "context": "Ambiguous action",
+    "source": "Transfer",
+    "initial": "تحويل",
+    "final": "تحويل",
+    "status": "Question",
+    "comment": "Confirm whether transfer refers to money, a call, or account credit."
+  },
+  {
+    "id": "S23",
+    "context": "Confirmation",
+    "source": "Send %1$s to %2$s?",
+    "initial": "إرسال %2$s؟",
+    "final": "هل تريد إرسال %1$s إلى %2$s؟",
+    "status": "Corrected",
+    "comment": "Restore amount placeholder; preserve recipient."
+  },
+  {
+    "id": "S24",
+    "context": "Support menu",
+    "source": "Help & support",
+    "initial": "المساعدة والدعم",
+    "final": "المساعدة والدعم",
+    "status": "OK",
+    "comment": "Natural consistent menu label."
+  }
+]
