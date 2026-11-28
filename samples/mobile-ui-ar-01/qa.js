@@ -9,5 +9,10 @@ const rows = JSON.parse(fs.readFileSync(path.join(__dirname,"strings.json"),"utf
 const report = audit(rows);
 const controls = [["%1$s","%s","placeholders"],["<b>Text</b>","Text","tags"],["A\\nB","AB","breaks"],["DemoCall","ديموكول","brand"]].map(([s,t,k])=>({rule:k,passed:check(s,t).includes(k)}));
 if (fs.readFileSync(path.join(__dirname,"strings.csv"),"utf8") !== csv(rows)) report.errors.push("CSV differs from source JSON");
-console.log(JSON.stringify({...report,negativeControls:controls},null,2));
+const preview = fs.readFileSync(path.join(__dirname,"preview.html"),"utf8");
+const shown = [...preview.matchAll(/data-string="(S\d+)"/g)].map(m => m[1]);
+const expected = rows.filter(r => r.status !== "Question").map(r => r.id);
+if (expected.some(id => !shown.includes(id)) || shown.some(id => !expected.includes(id))) report.errors.push("Preview coverage mismatch");
+if (!preview.includes('lang="ar" dir="rtl"')) report.errors.push("Missing Arabic RTL document direction");
+console.log(JSON.stringify({...report,negativeControls:controls,previewCoverage:{expected:expected.length,shown:new Set(shown).size}},null,2));
 process.exitCode = report.after.length || report.errors.length || controls.some(c=>!c.passed) ? 1 : 0;

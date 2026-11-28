@@ -78,7 +78,7 @@
     "initial": "فشل الدفع. حاول مجدداً.",
     "final": "تعذّر الدفع. حاول مرة أخرى.",
     "status": "Corrected",
-    "comment": "Improve natural error wording."
+    "comment": "Optional stylistic revision; original meaning is acceptable."
   },
   {
     "id": "S10",
@@ -112,9 +112,9 @@
     "context": "Duration",
     "source": "Call duration: %d min",
     "initial": "مدة المكالمة: %s دقيقة",
-    "final": "مدة المكالمة: %d د",
+    "final": "مدة المكالمة: %d دقيقة",
     "status": "Corrected",
-    "comment": "Restore integer placeholder; compact unit label."
+    "comment": "Restore the integer placeholder and retain a readable unit."
   },
   {
     "id": "S14",
