@@ -1,0 +1,104 @@
+[
+  {
+    "id": "T01",
+    "en": "Balance",
+    "ar": "الرصيد",
+    "status": "selected",
+    "ids": [
+      "S02",
+      "S08",
+      "S15"
+    ],
+    "doNotUse": [
+      "ميزان"
+    ]
+  },
+  {
+    "id": "T02",
+    "en": "Top up",
+    "ar": "شحن الرصيد",
+    "status": "selected",
+    "ids": [
+      "S01",
+      "S08"
+    ],
+    "doNotUse": [
+      "التوب أب"
+    ]
+  },
+  {
+    "id": "T03",
+    "en": "Promo code",
+    "ar": "الرمز الترويجي",
+    "status": "selected",
+    "ids": [
+      "S04",
+      "S07"
+    ],
+    "doNotUse": [
+      "كود العرض"
+    ]
+  },
+  {
+    "id": "T04",
+    "en": "Invite code",
+    "ar": "رمز الدعوة",
+    "status": "selected",
+    "ids": [
+      "S05"
+    ],
+    "doNotUse": []
+  },
+  {
+    "id": "T05",
+    "en": "Payment (process)",
+    "ar": "الدفع",
+    "status": "selected",
+    "ids": [
+      "S09"
+    ],
+    "doNotUse": []
+  },
+  {
+    "id": "T06",
+    "en": "Payment (amount received)",
+    "ar": "الدفعة",
+    "status": "selected",
+    "ids": [
+      "S16"
+    ],
+    "doNotUse": []
+  },
+  {
+    "id": "T07",
+    "en": "Sign out",
+    "ar": "تسجيل الخروج",
+    "status": "selected",
+    "ids": [
+      "S20"
+    ],
+    "doNotUse": [
+      "توقيع الخروج"
+    ]
+  },
+  {
+    "id": "T08",
+    "en": "Credit",
+    "ar": null,
+    "status": "provisional",
+    "ids": [
+      "S21"
+    ],
+    "doNotUse": []
+  },
+  {
+    "id": "T09",
+    "en": "Transfer",
+    "ar": null,
+    "status": "provisional",
+    "ids": [
+      "S22"
+    ],
+    "doNotUse": []
+  }
+]

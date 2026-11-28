@@ -1,9 +1,18 @@
 {
+  "schemaVersion": 2,
+  "generatedBy": "qa.js",
   "rows": 24,
   "statuses": {
-    "OK": 6,
-    "Corrected": 16,
+    "OK": 5,
+    "Corrected": 17,
     "Question": 2
+  },
+  "categories": {
+    "style": 2,
+    "error": 13,
+    "terminology": 2,
+    "none": 5,
+    "question": 2
   },
   "before": [
     {
@@ -49,6 +58,13 @@
       ]
     },
     {
+      "id": "S18",
+      "issues": [
+        "unexpectedLatin",
+        "untranslated"
+      ]
+    },
+    {
       "id": "S23",
       "issues": [
         "placeholders"
@@ -57,23 +73,81 @@
   ],
   "after": [],
   "errors": [],
-  "negativeControls": [
+  "termFindings": [],
+  "reorders": [],
+  "unresolved": [
+    "S21",
+    "S22"
+  ],
+  "controls": [
     {
-      "rule": "placeholders",
-      "passed": true
+      "name": "missing positional",
+      "pass": true
     },
     {
-      "rule": "tags",
-      "passed": true
+      "name": "changed type",
+      "pass": true
     },
     {
-      "rule": "breaks",
-      "passed": true
+      "name": "float",
+      "pass": true
     },
     {
-      "rule": "brand",
-      "passed": true
+      "name": "message format",
+      "pass": true
+    },
+    {
+      "name": "iOS token",
+      "pass": true
+    },
+    {
+      "name": "literal percent",
+      "pass": true
+    },
+    {
+      "name": "tag",
+      "pass": true
+    },
+    {
+      "name": "line break",
+      "pass": true
+    },
+    {
+      "name": "brand",
+      "pass": true
+    },
+    {
+      "name": "untranslated",
+      "pass": true
+    },
+    {
+      "name": "whitespace",
+      "pass": true
+    },
+    {
+      "name": "punctuation",
+      "pass": true
+    },
+    {
+      "name": "clean positional",
+      "pass": true
+    },
+    {
+      "name": "legitimate reorder",
+      "pass": true
+    },
+    {
+      "name": "clean text",
+      "pass": true
+    },
+    {
+      "name": "positional reorder diagnostic",
+      "pass": true
     }
   ],
-  "scope": "Structural checks only; Arabic linguistic, device-layout and contextual approval pending."
+  "previewCoverage": {
+    "expected": 22,
+    "shown": 22
+  },
+  "scope": "Structural, mapped terminology, resource generation and preview ID coverage only. Linguistic sign-off, semantic placeholder roles, Android build, device rendering and accessibility are not verified."
 }

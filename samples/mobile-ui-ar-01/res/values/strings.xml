@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="top_up_button">Top up</string>
+  <string name="balance_label">Balance</string>
+  <string name="balance_message">Your balance is %1$s</string>
+  <string name="promo_code">Promo code</string>
+  <string name="invite_code">Invite code</string>
+  <string name="apply_button">Apply</string>
+  <string name="promo_code_invalid">Invalid promo code</string>
+  <string name="top_up_success">Top-up successful</string>
+  <string name="payment_failed">Payment failed. Try again.</string>
+  <string name="call_now">Call now</string>
+  <string name="rate_per_minute">%1$s per minute</string>
+  <string name="destination_unavailable">Calls to %s are unavailable.</string>
+  <string name="call_duration">Call duration: %d min</string>
+  <string name="welcome">Welcome to DemoCall</string>
+  <string name="low_balance"><b>Low balance</b></string>
+  <string name="payment_received">Payment received.\nThank you!</string>
+  <string name="notifications">Notifications</string>
+  <string name="continue_button">Continue</string>
+  <string name="cancel_button">Cancel</string>
+  <string name="sign_out">Sign out</string>
+  <string name="send_confirmation">Send %1$s to %2$s?</string>
+  <string name="help_support">Help &amp; support</string>
+</resources>

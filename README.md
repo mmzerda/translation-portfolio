@@ -13,7 +13,7 @@ A developing portfolio for Arabic–English translation, software localization a
 
 | Directory | Purpose | Status |
 | --- | --- | --- |
-| [samples](samples/) | Independent, permission-cleared translation and QA samples | Case study 01 — draft |
+| [samples](samples/) | Original synthetic samples; no client material | Case study 01 — review sample |
 | [glossary](glossary/) | Terminology records with sources and context | In preparation |
 | [po-practice](po-practice/) | Gettext localization exercises | In preparation |
 
@@ -28,6 +28,6 @@ Samples document their origin and review status. Independent exercises are not c
 
 ## Selected case studies
 
-- [Arabic mobile UI localization QA](samples/mobile-ui-ar-01/) — 24 synthetic strings, row-level corrections, terminology decisions and reproducible structural checks. Includes a responsive Arabic interface mockup; linguistic sign-off and Android device review pending.
+- [Arabic mobile UI localization QA](samples/mobile-ui-ar-01/) — 24 synthetic strings, row-level corrections, terminology decisions and reproducible structural checks. Includes a responsive Arabic mockup, Android resource examples and reproducible QA; linguistic sign-off and device review pending.
 
 No measured linguistic accuracy or completed client assignment is claimed by this repository at present.

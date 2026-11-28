@@ -13,4 +13,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node samples/mobile-ui-ar-01/qa.js
+      - name: Regenerate and compare QA report
+        run: |
+          node samples/mobile-ui-ar-01/qa.js > /tmp/qa-report.json
+          diff -u samples/mobile-ui-ar-01/qa-report.json /tmp/qa-report.json
+      - name: Check XML well-formedness
+        run: |
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          for f in Path("samples/mobile-ui-ar-01/res").rglob("*.xml"):
+              ET.parse(f)
+              print(f"XML parsed: {f}")
+          PY

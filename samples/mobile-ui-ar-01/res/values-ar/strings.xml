@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="top_up_button">شحن الرصيد</string>
+  <string name="balance_label">الرصيد</string>
+  <string name="balance_message">رصيدك: %1$s</string>
+  <string name="promo_code">الرمز الترويجي</string>
+  <string name="invite_code">رمز الدعوة</string>
+  <string name="apply_button">تطبيق</string>
+  <string name="promo_code_invalid">الرمز الترويجي غير صالح</string>
+  <string name="top_up_success">تم شحن الرصيد</string>
+  <string name="payment_failed">تعذّر الدفع. يُرجى المحاولة مرة أخرى.</string>
+  <string name="call_now">اتصل الآن</string>
+  <string name="rate_per_minute">%1$s للدقيقة</string>
+  <string name="destination_unavailable">لا تتوفر المكالمات إلى %s.</string>
+  <string name="call_duration">مدة المكالمة (بالدقائق): %d</string>
+  <string name="welcome">مرحبًا بك في DemoCall</string>
+  <string name="low_balance"><b>الرصيد منخفض</b></string>
+  <string name="payment_received">تم استلام الدفعة.\nشكرًا!</string>
+  <string name="notifications">الإشعارات</string>
+  <string name="continue_button">متابعة</string>
+  <string name="cancel_button">إلغاء</string>
+  <string name="sign_out">تسجيل الخروج</string>
+  <string name="send_confirmation">إرسال %1$s إلى %2$s؟</string>
+  <string name="help_support">المساعدة والدعم</string>
+</resources>

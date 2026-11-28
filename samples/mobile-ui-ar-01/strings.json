@@ -4,9 +4,17 @@
     "context": "Button",
     "source": "Top up",
     "initial": "اشحن الرصيد",
-    "final": "اشحن الرصيد",
-    "status": "OK",
-    "comment": "Clear action."
+    "final": "شحن الرصيد",
+    "status": "Corrected",
+    "comment": "Use the verbal-noun convention for account actions.",
+    "key": "top_up_button",
+    "locale": "ar",
+    "control": "Button",
+    "maxChars": null,
+    "category": "style",
+    "severity": "low",
+    "placeholderRoles": {},
+    "proposedOptions": []
   },
   {
     "id": "S02",
@@ -15,7 +23,15 @@
     "initial": "ميزان",
     "final": "الرصيد",
     "status": "Corrected",
-    "comment": "Use account terminology."
+    "comment": "Use account terminology.",
+    "key": "balance_label",
+    "locale": "ar",
+    "control": "Account label",
+    "maxChars": null,
+    "category": "error",
+    "severity": "medium",
+    "placeholderRoles": {},
+    "proposedOptions": []
   },
   {
     "id": "S03",
@@ -24,7 +40,17 @@
     "initial": "رصيدك هو",
     "final": "رصيدك: %1$s",
     "status": "Corrected",
-    "comment": "Restore the positional placeholder."
+    "comment": "Restore the amount token; recast as a compact label.",
+    "key": "balance_message",
+    "locale": "ar",
+    "control": "Balance message",
+    "maxChars": null,
+    "category": "error",
+    "severity": "high",
+    "placeholderRoles": {
+      "%1$s": "balance"
+    },
+    "proposedOptions": []
   },
   {
     "id": "S04",
@@ -33,7 +59,15 @@
     "initial": "كود العرض",
     "final": "الرمز الترويجي",
     "status": "Corrected",
-    "comment": "Standardize terminology."
+    "comment": "Standardize terminology.",
+    "key": "promo_code",
+    "locale": "ar",
+    "control": "Input label",
+    "maxChars": null,
+    "category": "terminology",
+    "severity": "medium",
+    "placeholderRoles": {},
+    "proposedOptions": []
   },
   {
     "id": "S05",
@@ -42,7 +76,15 @@
     "initial": "رمز الدعوة",
     "final": "رمز الدعوة",
     "status": "OK",
-    "comment": "Consistent with invitation terminology."
+    "comment": "Consistent with invitation terminology.",
+    "key": "invite_code",
+    "locale": "ar",
+    "control": "Input label",
+    "maxChars": null,
+    "category": "none",
+    "severity": "none",
+    "placeholderRoles": {},
+    "proposedOptions": []
   },
   {
     "id": "S06",
@@ -51,7 +93,15 @@
     "initial": "يطبق",
     "final": "تطبيق",
     "status": "Corrected",
-    "comment": "Use a concise button label."
+    "comment": "Use a concise button label.",
+    "key": "apply_button",
+    "locale": "ar",
+    "control": "Button",
+    "maxChars": null,
+    "category": "error",
+    "severity": "medium",
+    "placeholderRoles": {},
+    "proposedOptions": []
   },
   {
     "id": "S07",
@@ -60,7 +110,15 @@
     "initial": "الكود غير صحيح",
     "final": "الرمز الترويجي غير صالح",
     "status": "Corrected",
-    "comment": "Identify the invalid field."
+    "comment": "Identify the invalid field.",
+    "key": "promo_code_invalid",
+    "locale": "ar",
+    "control": "Validation",
+    "maxChars": null,
+    "category": "terminology",
+    "severity": "medium",
+    "placeholderRoles": {},
+    "proposedOptions": []
   },
   {
     "id": "S08",
@@ -69,16 +127,32 @@
     "initial": "نجح التوب أب",
     "final": "تم شحن الرصيد",
     "status": "Corrected",
-    "comment": "Natural Modern Standard Arabic."
+    "comment": "Completion wording conveys success without redundant wording.",
+    "key": "top_up_success",
+    "locale": "ar",
+    "control": "Confirmation",
+    "maxChars": null,
+    "category": "error",
+    "severity": "medium",
+    "placeholderRoles": {},
+    "proposedOptions": []
   },
   {
     "id": "S09",
     "context": "Error",
     "source": "Payment failed. Try again.",
     "initial": "فشل الدفع. حاول مجدداً.",
-    "final": "تعذّر الدفع. حاول مرة أخرى.",
+    "final": "تعذّر الدفع. يُرجى المحاولة مرة أخرى.",
     "status": "Corrected",
-    "comment": "Optional stylistic revision; original meaning is acceptable."
+    "comment": "Stylistic revision with neutral address; original meaning acceptable.",
+    "key": "payment_failed",
+    "locale": "ar",
+    "control": "Error",
+    "maxChars": null,
+    "category": "style",
+    "severity": "low",
+    "placeholderRoles": {},
+    "proposedOptions": []
   },
   {
     "id": "S10",
@@ -87,7 +161,15 @@
     "initial": "اتصل الآن",
     "final": "اتصل الآن",
     "status": "OK",
-    "comment": "Clear action."
+    "comment": "Clear action.",
+    "key": "call_now",
+    "locale": "ar",
+    "control": "Button",
+    "maxChars": null,
+    "category": "none",
+    "severity": "none",
+    "placeholderRoles": {},
+    "proposedOptions": []
   },
   {
     "id": "S11",
@@ -96,25 +178,55 @@
     "initial": "%s للدقيقة",
     "final": "%1$s للدقيقة",
     "status": "Corrected",
-    "comment": "Preserve positional placeholder exactly."
+    "comment": "Preserve positional placeholder exactly.",
+    "key": "rate_per_minute",
+    "locale": "ar",
+    "control": "Rate label",
+    "maxChars": null,
+    "category": "error",
+    "severity": "medium",
+    "placeholderRoles": {
+      "%1$s": "rate"
+    },
+    "proposedOptions": []
   },
   {
     "id": "S12",
     "context": "Notice",
     "source": "Calls to %s are unavailable.",
     "initial": "الاتصالات غير متاحة.",
-    "final": "الاتصال بـ%s غير متاح.",
+    "final": "لا تتوفر المكالمات إلى %s.",
     "status": "Corrected",
-    "comment": "Restore destination placeholder."
+    "comment": "Restore destination; avoid a joined preposition before a mixed-direction value.",
+    "key": "destination_unavailable",
+    "locale": "ar",
+    "control": "Notice",
+    "maxChars": null,
+    "category": "error",
+    "severity": "high",
+    "placeholderRoles": {
+      "%s": "destination"
+    },
+    "proposedOptions": []
   },
   {
     "id": "S13",
     "context": "Duration",
     "source": "Call duration: %d min",
     "initial": "مدة المكالمة: %s دقيقة",
-    "final": "مدة المكالمة: %d دقيقة",
+    "final": "مدة المكالمة (بالدقائق): %d",
     "status": "Corrected",
-    "comment": "Restore the integer placeholder and retain a readable unit."
+    "comment": "Restore integer token and avoid plural agreement dependent on runtime quantity.",
+    "key": "call_duration",
+    "locale": "ar",
+    "control": "Duration",
+    "maxChars": null,
+    "category": "error",
+    "severity": "high",
+    "placeholderRoles": {
+      "%d": "minutes"
+    },
+    "proposedOptions": []
   },
   {
     "id": "S14",
@@ -123,7 +235,15 @@
     "initial": "مرحبًا بك في ديموكول",
     "final": "مرحبًا بك في DemoCall",
     "status": "Corrected",
-    "comment": "Preserve fictional brand spelling."
+    "comment": "Preserve fictional brand spelling.",
+    "key": "welcome",
+    "locale": "ar",
+    "control": "Brand notice",
+    "maxChars": null,
+    "category": "error",
+    "severity": "medium",
+    "placeholderRoles": {},
+    "proposedOptions": []
   },
   {
     "id": "S15",
@@ -132,16 +252,32 @@
     "initial": "الرصيد منخفض",
     "final": "<b>الرصيد منخفض</b>",
     "status": "Corrected",
-    "comment": "Restore formatting tags."
+    "comment": "Restore formatting tags.",
+    "key": "low_balance",
+    "locale": "ar",
+    "control": "Rich text",
+    "maxChars": null,
+    "category": "error",
+    "severity": "medium",
+    "placeholderRoles": {},
+    "proposedOptions": []
   },
   {
     "id": "S16",
     "context": "Multiline notice",
     "source": "Payment received.\\nThank you!",
     "initial": "تم استلام الدفع. شكرًا!",
-    "final": "تم استلام الدفعة.\\nشكرًا لك!",
+    "final": "تم استلام الدفعة.\\nشكرًا!",
     "status": "Corrected",
-    "comment": "Preserve literal escaped line break."
+    "comment": "Retain line break; payment received refers to the amount.",
+    "key": "payment_received",
+    "locale": "ar",
+    "control": "Multiline notice",
+    "maxChars": null,
+    "category": "error",
+    "severity": "high",
+    "placeholderRoles": {},
+    "proposedOptions": []
   },
   {
     "id": "S17",
@@ -150,7 +286,15 @@
     "initial": "الإشعارات",
     "final": "الإشعارات",
     "status": "OK",
-    "comment": "Standard label."
+    "comment": "Standard label.",
+    "key": "notifications",
+    "locale": "ar",
+    "control": "Settings title",
+    "maxChars": null,
+    "category": "none",
+    "severity": "none",
+    "placeholderRoles": {},
+    "proposedOptions": []
   },
   {
     "id": "S18",
@@ -159,7 +303,15 @@
     "initial": "Continue",
     "final": "متابعة",
     "status": "Corrected",
-    "comment": "Translate untranslated text."
+    "comment": "Translate untranslated text.",
+    "key": "continue_button",
+    "locale": "ar",
+    "control": "Button",
+    "maxChars": null,
+    "category": "error",
+    "severity": "medium",
+    "placeholderRoles": {},
+    "proposedOptions": []
   },
   {
     "id": "S19",
@@ -168,7 +320,15 @@
     "initial": "إلغاء",
     "final": "إلغاء",
     "status": "OK",
-    "comment": "Standard label."
+    "comment": "Standard label.",
+    "key": "cancel_button",
+    "locale": "ar",
+    "control": "Button",
+    "maxChars": null,
+    "category": "none",
+    "severity": "none",
+    "placeholderRoles": {},
+    "proposedOptions": []
   },
   {
     "id": "S20",
@@ -177,34 +337,76 @@
     "initial": "توقيع الخروج",
     "final": "تسجيل الخروج",
     "status": "Corrected",
-    "comment": "Use established UI terminology."
+    "comment": "Use established UI terminology.",
+    "key": "sign_out",
+    "locale": "ar",
+    "control": "Account action",
+    "maxChars": null,
+    "category": "error",
+    "severity": "medium",
+    "placeholderRoles": {},
+    "proposedOptions": []
   },
   {
     "id": "S21",
     "context": "Ambiguous label",
     "source": "Credit",
     "initial": "ائتمان",
-    "final": "رصيد",
+    "final": null,
     "status": "Question",
-    "comment": "Confirm whether this means prepaid balance or credit facility."
+    "comment": "Credit may collide with Balance; clarify the product concept.",
+    "key": "credit",
+    "locale": "ar",
+    "control": "Ambiguous label",
+    "maxChars": null,
+    "category": "question",
+    "severity": "medium",
+    "placeholderRoles": {},
+    "proposedOptions": [
+      "رصيد دائن",
+      "حد ائتماني"
+    ]
   },
   {
     "id": "S22",
     "context": "Ambiguous action",
     "source": "Transfer",
     "initial": "تحويل",
-    "final": "تحويل",
+    "final": null,
     "status": "Question",
-    "comment": "Confirm whether transfer refers to money, a call, or account credit."
+    "comment": "Clarify whether this transfers a call, money, or account credit.",
+    "key": "transfer",
+    "locale": "ar",
+    "control": "Ambiguous action",
+    "maxChars": null,
+    "category": "question",
+    "severity": "medium",
+    "placeholderRoles": {},
+    "proposedOptions": [
+      "تحويل المكالمة",
+      "تحويل الرصيد",
+      "تحويل الأموال"
+    ]
   },
   {
     "id": "S23",
     "context": "Confirmation",
     "source": "Send %1$s to %2$s?",
     "initial": "إرسال %2$s؟",
-    "final": "هل تريد إرسال %1$s إلى %2$s؟",
+    "final": "إرسال %1$s إلى %2$s؟",
     "status": "Corrected",
-    "comment": "Restore amount placeholder; preserve recipient."
+    "comment": "Restore amount and recipient; use neutral confirmation wording.",
+    "key": "send_confirmation",
+    "locale": "ar",
+    "control": "Confirmation",
+    "maxChars": null,
+    "category": "error",
+    "severity": "high",
+    "placeholderRoles": {
+      "%1$s": "amount",
+      "%2$s": "recipient"
+    },
+    "proposedOptions": []
   },
   {
     "id": "S24",
@@ -213,6 +415,14 @@
     "initial": "المساعدة والدعم",
     "final": "المساعدة والدعم",
     "status": "OK",
-    "comment": "Natural consistent menu label."
+    "comment": "Natural consistent menu label.",
+    "key": "help_support",
+    "locale": "ar",
+    "control": "Support menu",
+    "maxChars": null,
+    "category": "none",
+    "severity": "none",
+    "placeholderRoles": {},
+    "proposedOptions": []
   }
 ]
